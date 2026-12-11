@@ -1,0 +1,13 @@
+# Não versionar jogos, BIOS, imagens de discos ou saves privados
+*.iso
+*.chd
+*.bin
+*.cue
+*.img
+*.vcd
+*.psu
+*.psv
+*.vmc
+*.elf
+backups/
+private/
