@@ -19,3 +19,5 @@
 - Usuário informou cartão antigo FMCB/uLaunchELF/HDLoader/OPL e HD em formato específico PS2 (provável APA/HDL). Objetivo: atualizar e reduzir aplicações, ReNavi como possível interface principal.
 - Proposta, não teste: FMCB 1.966 + wLaunchELF R3Z 4.78 + OPL 1.2.0 beta recente + BB_GAMESTAR.ELF. Manter recuperação por cartão e considerar inicialização automática de ReNavi após testes; não trocar bootloader desnecessariamente. Preservar cartão original e saves.
 - Pendente: confirmar cartão alternativo/backup, boot funcional e aproveitamento dos 320 GB (Preview não expande automaticamente). Fontes oficiais no STATUS.md.
+
+- Arquivos oficiais verificados na seção Assets em 2026-12-17: https://github.com/israpps/FreeMcBoot-Installer/releases/download/latest/FMCB-1966.7z ; https://github.com/saildot4k/wLaunchELF_R3Z/releases/download/4.80/WLE-R3Z.ELF (4.80 substitui indicação anterior de 4.78, variante normal sem DS34); https://github.com/ps2homebrew/Open-PS2-Loader/releases/download/latest/OPNPS2LD.ELF (v1.2.0-Beta-2271-b3a2199, link rolling). Não instalados/testados ainda. ReNavi: https://archive.org/details/renavi-ps2 .
