@@ -12,3 +12,6 @@
 - README oficial do projeto consultado diretamente: v0.1.1 Preview; BB_GAMESTAR.ELF para adaptadores SATA terceiros; boot com códigos de cor para diagnóstico.
 - Próxima ação: identificar a mídia e última etapa de boot observada antes de recomendar alterações. Preservar dados e via de boot existente.
 - Referência: https://github.com/ReNavi-ps2/renavi#bug-reports-and-known-issues
+
+- Hardware confirmado pelo usuário: adaptador GameStar e HD SATA 320 GB.
+- Guia oficial de instalação v0.1.1 consultado: gravar imagem bruta no disco inteiro, sem formatação prévia necessária; iniciar BB_GAMESTAR.ELF. Espaço além de 11,5 GiB não é ampliado automaticamente. Não foi realizada gravação pelo assistente; preservar dados. https://github.com/ReNavi-ps2/renavi/blob/main/docs/INSTALL.md
