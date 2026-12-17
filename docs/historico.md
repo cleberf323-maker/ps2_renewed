@@ -6,3 +6,9 @@
 - Pesquisa preliminar identificou alternativas de software e armazenamento a verificar.
 - Próxima ação: inventário físico e teste de boot existente.
 - Estrutura documental inicial criada na branch padrão. Nenhuma intervenção física realizada.
+
+## 2026-12-17 — diagnóstico ReNavi
+- Usuário relata tentativas de execução sem sucesso, ainda sem detalhes do sintoma ou procedimento.
+- README oficial do projeto consultado diretamente: v0.1.1 Preview; BB_GAMESTAR.ELF para adaptadores SATA terceiros; boot com códigos de cor para diagnóstico.
+- Próxima ação: identificar a mídia e última etapa de boot observada antes de recomendar alterações. Preservar dados e via de boot existente.
+- Referência: https://github.com/ReNavi-ps2/renavi#bug-reports-and-known-issues
