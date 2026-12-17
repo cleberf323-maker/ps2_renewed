@@ -1,4 +1,4 @@
-# Estado atual — 2026-12-11
+# Estado atual — 2026-12-17
 
 ## Inventário informado
 - PS2 FAT, guardado há bastante tempo.
@@ -22,4 +22,10 @@
 - [ ] Avaliar exFAT e PSBBN Definitive somente após confirmar suporte do adaptador e plano de recuperação.
 - [ ] Testar jogos próprios, vídeo, controles e estabilidade.
 
-Nenhum teste físico ou alteração no console foi executado nesta sessão.
+## Diagnóstico ReNavi — 2026-12-17
+- Usuário relata tentativas de rodar ReNavi sem sucesso; método, versão, mídia, cor de travamento e modelo do adaptador ainda não informados.
+- README oficial consultado: v0.1.1 Preview, SATA de terceiros exige BB_GAMESTAR.ELF, mídia USB exige exFAT e PSBBN/psbbn.img + BB_USB.ELF. O boot por cores permite localizar a falha.
+- Próximo passo: identificar o método usado e estágio de falha; não solicitar nova formatação ou sobrescrita de HD antes disso.
+- Fonte: https://github.com/ReNavi-ps2/renavi#bug-reports-and-known-issues
+
+Nenhuma intervenção física foi executada pelo assistente; os testes relatados pelo usuário ainda não foram detalhados.
