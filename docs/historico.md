@@ -25,3 +25,8 @@
 - Usuário confirma downloads dos aplicativos completos e que já tentou colocar ReNavi 0.1.1 e BB_GAMESTAR.ELF no HD sem sucesso; não confirmado se foi gravação bruta da imagem ou cópia de arquivos. Próximo teste não destrutivo: pendrive FAT32 com WLE-R3Z.ELF, OPNPS2LD.ELF, BB_GAMESTAR.ELF e pacote FMCB extraído; iniciar WLE-R3Z pelo uLaunchELF antigo antes de modificar cartão. Alternativa de distribuição consultada: https://hardlevel.com.br/download/renavi-renavi-psbbn-renavi-v0-1-1-preview-zip/ e https://hardlevel.com.br/download/renavi-renavi-psbbn-bb_gamestar-elf/ ; hashes dos arquivos do usuário ainda não conferidos.
 
 - Segundo Memory Card disponível confirmado pelo usuário. Plano: manter cartão legado inalterado no slot 1; instalar FMCB 1.966 normalmente no segundo cartão no slot 2, preservar quaisquer saves existentes, testar novo cartão sozinho no slot 1 antes de atualizar aplicativos. Não usar Multi-Install/FHDB/Format HDD. Instalação ainda não confirmada. Fonte: https://github.com/israpps/FreeMcBoot-Installer .
+
+## Teste confirmado pelo usuário
+- FMCB-1966.7z apresentou extração em arquivos de 0 KB com WinRAR, mesmo após novo download; extração com 7-Zip funcionou.
+- Segundo Memory Card recebeu FMCB 1.966; reinicialização bem-sucedida, LaunchELF 4.43 disponível no menu. Cartão legado deve permanecer preservado.
+- Próximo teste: executar WLE-R3Z.ELF 4.80 pelo pendrive via LaunchELF 4.43; se funcionar, copiar para mc0:/BOOT/WLE-R3Z.ELF sem sobrescrever BOOT.ELF antes de configurar o menu. Ainda não testado.
