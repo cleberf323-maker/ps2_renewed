@@ -15,3 +15,7 @@
 
 - Hardware confirmado pelo usuário: adaptador GameStar e HD SATA 320 GB.
 - Guia oficial de instalação v0.1.1 consultado: gravar imagem bruta no disco inteiro, sem formatação prévia necessária; iniciar BB_GAMESTAR.ELF. Espaço além de 11,5 GiB não é ampliado automaticamente. Não foi realizada gravação pelo assistente; preservar dados. https://github.com/ReNavi-ps2/renavi/blob/main/docs/INSTALL.md
+
+- Usuário informou cartão antigo FMCB/uLaunchELF/HDLoader/OPL e HD em formato específico PS2 (provável APA/HDL). Objetivo: atualizar e reduzir aplicações, ReNavi como possível interface principal.
+- Proposta, não teste: FMCB 1.966 + wLaunchELF R3Z 4.78 + OPL 1.2.0 beta recente + BB_GAMESTAR.ELF. Manter recuperação por cartão e considerar inicialização automática de ReNavi após testes; não trocar bootloader desnecessariamente. Preservar cartão original e saves.
+- Pendente: confirmar cartão alternativo/backup, boot funcional e aproveitamento dos 320 GB (Preview não expande automaticamente). Fontes oficiais no STATUS.md.
