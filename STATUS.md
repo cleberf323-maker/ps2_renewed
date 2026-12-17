@@ -4,7 +4,7 @@
 - PS2 FAT, guardado há bastante tempo.
 - Leitor óptico inoperante.
 - Desbloqueio por chip (modelo desconhecido).
-- OPL anteriormente utilizado com Memory Card de boot.
+- Memory Card antigo montado com FMCB, uLaunchELF, HDLoader, OPL e outros; HD antigo em formato específico PS2 (provável APA/HDL, não verificado).
 - Adaptador GameStar para HD SATA interno de 320 GB, conforme informado pelo usuário.
 - Estado elétrico, boot atual, integridade do HD e saves ainda não verificados.
 
@@ -31,3 +31,10 @@
 Nenhuma intervenção física foi executada pelo assistente; os testes relatados pelo usuário ainda não foram detalhados.
 
 - Guia oficial INSTALL.md conferido: imagem bruta de 11,5 GiB deve ser gravada no disco inteiro (não copiar como arquivo para partição exFAT/APA). A versão 0.1.1 não expande automaticamente o espaço restante. Procedimento destrutivo; preservar dados antes de gravar. Fonte: https://github.com/ReNavi-ps2/renavi/blob/main/docs/INSTALL.md
+
+## Modernização do Memory Card — proposta
+- Usuário deseja reformular o cartão com aplicativos atualizados e apenas essenciais, usando ReNavi como possível interface principal.
+- Proposta inicial: FMCB 1.966, wLaunchELF R3Z 4.78, OPL 1.2.0 beta recente e BB_GAMESTAR.ELF; aposentar HDLoader após testes. Manter boot/recuperação independente do HD e ativar autoboot do ReNavi só após validação. Alternativa PS2BBL possível, não necessária inicialmente.
+- A versão Preview ReNavi não expande o disco automaticamente; avaliar uso efetivo dos 320 GB antes de assumir a migração como definitiva. OPL atual suporta exFAT interno; formato anterior provavelmente APA/HDL, ainda não confirmado.
+- Fontes: https://github.com/israpps/FreeMcBoot-Installer ; https://github.com/saildot4k/wLaunchELF_R3Z/releases ; https://github.com/ps2homebrew/Open-PS2-Loader/releases ; https://github.com/ps2homebrew/Open-PS2-Loader/issues/1511 .
+- Próximo passo: confirmar boot atual e se há segundo Memory Card; backup antes de modificar. Proposta ainda não testada nem aprovada como configuração definitiva.
