@@ -30,3 +30,8 @@
 - FMCB-1966.7z apresentou extração em arquivos de 0 KB com WinRAR, mesmo após novo download; extração com 7-Zip funcionou.
 - Segundo Memory Card recebeu FMCB 1.966; reinicialização bem-sucedida, LaunchELF 4.43 disponível no menu. Cartão legado deve permanecer preservado.
 - Próximo teste: executar WLE-R3Z.ELF 4.80 pelo pendrive via LaunchELF 4.43; se funcionar, copiar para mc0:/BOOT/WLE-R3Z.ELF sem sobrescrever BOOT.ELF antes de configurar o menu. Ainda não testado.
+
+## 2026-12-18 — organização do novo Memory Card
+- Usuário confirma atualização para wLaunchELF 4.80; rótulo antigo permanece no menu FMCB. Nome e caminho do atalho podem ser ajustados pelo FMCB Configurator (Configure OSDSYS Options / Configure Item / Save CNF to MC0). Caminho atual do ELF ainda não informado.
+- Objetivo: menu mínimo com Browser, System Configuration, PlayStation BB Navigator (BB_GAMESTAR.ELF), Open PS2 Loader, wLaunchELF e Free McBoot Configurator, sem versões nos rótulos. Proposta ainda não validada.
+- Próximos passos: conferir pastas e espaço livre em mc0: e BOOT; copiar/testar OPNPS2LD.ELF e configurar atalhos. BB_GAMESTAR.ELF no cartão se houver espaço suficiente, senão executável no USB. Preservar núcleo FMCB, configurações, saves e cartão legado; não apagar arquivos sem identificação. ReNavi/OPL ainda não testados nesta configuração.
